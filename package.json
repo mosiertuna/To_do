@@ -1,0 +1,25 @@
+{
+    "name": "todo-web-app",
+    "version": "1.0.0",
+    "description": "Full-stack TODO web application with React frontend and Node.js backend",
+    "main": "index.js",
+    "scripts": {
+        "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+        "build": "npm run build --prefix frontend",
+        "start": "concurrently \"npm run start --prefix backend\" \"npm run preview --prefix frontend\"",
+        "install-all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+        "clean": "rm -rf frontend/dist backend/node_modules frontend/node_modules node_modules"
+    },
+    "keywords": [
+        "todo",
+        "react",
+        "nodejs",
+        "mongodb",
+        "fullstack"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
